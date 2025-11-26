@@ -1,0 +1,56 @@
+.idea
+.gradle
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+hs_err_pid*
+
+# Build directories
+/.gradle/
+/build/
+**/build/
+
+# Gradle wrapper - keep wrapper files tracked
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Distribution archives
+*.jar
+*.war
+*.ear
+
+# IDE and editor files
+*.iml
+/.idea_modules/
+/.vscode/
+/.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local config and secrets
+local.properties
+.env
+*.local
+*.env
+
+# Test output
+/test-results
+/junit-reports
+
+# Kotlin
+*.kotlin_module
+kotlin-tooling
+
+# Spring Boot
+spring-boot-app.jar
+
+# Others
+coverage/
+reports/
+target/
+out/
